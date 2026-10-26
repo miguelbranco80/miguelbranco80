@@ -1,53 +1,55 @@
 ## Hi there. I'm Miguel Branco 👋
 
-I’m a founder and systems engineer based in Geneva, Switzerland, originally from Porto, Portugal.
+I'm a systems engineer and founder working on databases, compilers, distributed infrastructure, and AI runtimes. Based in Geneva, Switzerland 🇨🇭; originally from Porto, Portugal 🇵🇹.
 
-I'm CEO and co-founder of [RAW Labs](https://www.raw-labs.com). My background is in database engines, compilers, and distributed systems; today I work on AI tools, workflows, and execution runtimes.
+I'm CEO and co-founder of [RAW Labs](https://www.raw-labs.com), where I lead product strategy, technical direction, and the engineering team.
+
+Before RAW Labs, I worked on database engines at EPFL and distributed data management for the ATLAS experiment at CERN's Large Hadron Collider. I co-authored **NoDB**, which received the [**2022 ACM SIGMOD Test-of-Time Award**](https://sigmod.org/sigmod-2022-test-of-time-award/).
 
 ### 💼 Work
 
-**RAW Labs - CEO & Co-Founder** (_Mar 2015 – Present | Lausanne, Switzerland_)
+**RAW Labs — Co-founder, founding CTO, now CEO**  
+_Mar 2015 – Present | Lausanne, Switzerland_
 
-- Designed and implemented core parts of RAW’s query engine and its RQL/Snapi programming languages: type systems, query optimization using monoid comprehensions, JVM code generation, and later GraalVM/Truffle execution. Developed and maintained over a decade; now retired.
+- Led RAW Labs' shift to agent-driven engineering beginning in 2025, reshaping the team and development process around coding agents, automated testing, and code review.
+- Designed and implemented core parts of RAW's query engine and its RQL/Snapi programming languages: type systems, query optimization using monoid comprehensions, JVM code generation, and later GraalVM/Truffle execution. Developed and maintained over a decade; now retired.
 - Built [Kora](https://kora.raw-labs.com/), a platform for workflows involving people, AI agents, and enterprise systems, with durable execution, human approvals, managed credentials, and sandboxed tools.
 - Created [MXCP](https://mxcp.dev/), a declarative runtime for SQL and Python tools exposed through MCP, with OAuth, policy enforcement, auditing, and evaluations.
-- Built PostgreSQL data-federation infrastructure: foreign data wrappers, typed gRPC/Protobuf source interfaces, dynamic schema discovery, and query pushdown.
+- Built PostgreSQL-based data-federation infrastructure: foreign data wrappers, typed gRPC/Protobuf protocol, dynamic schema discovery, and query pushdown.
 
-**EPFL - Researcher in Database Systems** (_Oct 2010 – Feb 2015 | Lausanne, Switzerland_)
+**EPFL — Researcher in Database Systems, DIAS Laboratory**  
+_Oct 2010 – Feb 2015 | Lausanne, Switzerland_
 
-- Co-authored **NoDB** (SIGMOD 2012), which received the [**2022 ACM SIGMOD Test-of-Time Award**](https://sigmod.org/sigmod-2022-test-of-time-award/). The work enables querying raw files directly through selective parsing, adaptive indexing, and query-driven caching.
-- Co-developed RAW’s adaptive query engine, using generated access paths and selective materialization over heterogeneous scientific data.
-- Co-authored research on NUMA-aware transaction processing and the DORA transaction-engine demonstration, which received the **SIGMOD 2011 Best Demonstration Award**.
+- Co-authored **NoDB** (SIGMOD 2012): querying raw files directly using selective parsing, adaptive positional maps, and query-driven caching. The work was also featured in *Communications of the ACM*.
+- Co-developed [RAW's adaptive query engine](https://infoscience.epfl.ch/record/200346/files/raw.pdf), using generated access paths and selective materialization over heterogeneous scientific data.
+- Researched transaction processing on multicore hardware and co-authored the DORA transaction-engine demonstration, which received the [**SIGMOD 2011 Best Demonstration Award**](https://actu.epfl.ch/news/sigmod-2011-prof-ailamaki-and-her-co-authoring-t-3/).
 
-**CERN - Software Engineer** (_May 2003 – Mar 2009 | Geneva, Switzerland_)
+**CERN — Software Engineer, ATLAS Experiment**  
+_May 2003 – Mar 2009 | Geneva, Switzerland_
 
-- Led architecture and development of **DQ2**, ATLAS’s distributed data management system, evaluated across close to **100 computing sites with more than 14 PB of data**.
- 
+- Led architecture and development of **DQ2**, the distributed data management system for the **ATLAS experiment at the Large Hadron Collider**, operating across close to **100 computing sites with more than 14 PB of scientific data** in 2008.
+
 ### 👨‍💻 Technical background
 
-Python, TypeScript, Scala, Java, C, and SQL. PostgreSQL internals and FDWs, DuckDB, GraalVM/Truffle, Temporal, gRPC/Protobuf, and Kubernetes.
+- **Languages:** Python, TypeScript, Scala, Java, C, and SQL
+- **Data and execution:** PostgreSQL/FDWs, DuckDB, GraalVM/Truffle, Temporal, gRPC/Protobuf, ...
+- **Platforms:** Kubernetes, Containers, Linux, ...
 
 ### 🎯 Research and writing
 
-Publications on database execution, scientific data processing, and distributed data management: [Google Scholar](https://scholar.google.com/citations?hl=en&user=-9HaVzYAAAAJ).
+I write at [notes.spacebase.org](https://notes.spacebase.org), including [our experience building an autonomous software development harness](https://notes.spacebase.org/posts/building-our-own-software-dark-factory/): architectural checks, isolated full-stack tests, and agents working through CI and code review.
 
-Notes on systems and AI engineering: [notes.spacebase.org](https://notes.spacebase.org).
+More publications: [Google Scholar](https://scholar.google.com/citations?hl=en&user=-9HaVzYAAAAJ).
 
 ### 🎓 Education
 
-- **PhD, Computer Science (2004 – 2009), University of Southampton**
-Researched large-scale distributed systems and managed petabyte-scale scientific datasets in grid environments.
+- **PhD, Computer Science — University of Southampton**  
+  _2004–2009_  
+  Distributed data management and wide-area data transfer for large-scale scientific applications.
 
-- **Software Engineering (1998 – 2003), Universidade do Porto**
+- **Software Engineering — Universidade do Porto**  
+  _1998–2003_
 
-### 📫 Reach Me
-- Twitter/X: [@miguelbranco80](https://twitter.com/miguelbranco80) (don't use much...)
-- GitHub: You're here already
-- Blog: [notes.spacebase.org](https://notes.spacebase.org)
-- Website: [spacebase.org](https://spacebase.org)
+### 📫 Reach me
 
----
-
-> “Simple is better than clever. Declarative is better than obscure.”
- 
-> "Systems, not hacks."
+[Website](https://spacebase.org) · [Blog](https://notes.spacebase.org) · [X / Twitter](https://twitter.com/miguelbranco80)
