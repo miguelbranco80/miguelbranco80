@@ -4,7 +4,7 @@ I'm a systems engineer and founder working on databases, compilers, distributed 
 
 I'm CEO and co-founder of [RAW Labs](https://www.raw-labs.com), where I lead product strategy, technical direction, and the engineering team.
 
-Before RAW Labs, I worked on database engines at EPFL and distributed data management for the ATLAS experiment at CERN's Large Hadron Collider. I co-authored **NoDB**, which received the [**2022 ACM SIGMOD Test-of-Time Award**](https://sigmod.org/sigmod-2022-test-of-time-award/).
+Before RAW Labs, I worked on database engines at EPFL and distributed data management for the ATLAS experiment at CERN's Large Hadron Collider. At EPFL, I co-authored **NoDB**, originally published at SIGMOD 2012. The paper received the [**2022 ACM SIGMOD Test-of-Time Award**](https://sigmod.org/sigmod-2022-test-of-time-award/), and a version appeared in [*Communications of the ACM*](https://doi.org/10.1145/2830508) in 2015.
 
 ### 💼 Work
 
@@ -20,7 +20,7 @@ _Mar 2015 – Present | Lausanne, Switzerland_
 **EPFL — Researcher in Database Systems, DIAS Laboratory**  
 _Oct 2010 – Feb 2015 | Lausanne, Switzerland_
 
-- Co-authored **NoDB** (SIGMOD 2012): querying raw files directly using selective parsing, adaptive positional maps, and query-driven caching. The work was also featured in *Communications of the ACM*.
+- Co-authored **NoDB** (SIGMOD 2012): querying raw files directly using selective parsing, adaptive positional maps, and query-driven caching.
 - Co-developed [RAW's adaptive query engine](https://infoscience.epfl.ch/record/200346/files/raw.pdf), using generated access paths and selective materialization over heterogeneous scientific data.
 - Researched transaction processing on multicore hardware and co-authored the DORA transaction-engine demonstration, which received the [**SIGMOD 2011 Best Demonstration Award**](https://actu.epfl.ch/news/sigmod-2011-prof-ailamaki-and-her-co-authoring-t-3/).
 
